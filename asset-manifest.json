@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/i-note-book-mern/static/css/main.dead67f8.css",
+    "main.js": "/i-note-book-mern/static/js/main.90967e05.js",
+    "static/js/453.8d68aa0f.chunk.js": "/i-note-book-mern/static/js/453.8d68aa0f.chunk.js",
+    "index.html": "/i-note-book-mern/index.html",
+    "main.dead67f8.css.map": "/i-note-book-mern/static/css/main.dead67f8.css.map",
+    "main.90967e05.js.map": "/i-note-book-mern/static/js/main.90967e05.js.map",
+    "453.8d68aa0f.chunk.js.map": "/i-note-book-mern/static/js/453.8d68aa0f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dead67f8.css",
+    "static/js/main.90967e05.js"
+  ]
+}
